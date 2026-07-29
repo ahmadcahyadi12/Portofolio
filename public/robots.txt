@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmadcahyadirahman.vercel.app/sitemap.xml

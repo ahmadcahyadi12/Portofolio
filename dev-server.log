@@ -1,0 +1,282 @@
+yarn run v1.22.22
+$ next dev
+▲ Next.js 16.2.12 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.30.1:3000
+✓ Ready in 3.4s
+⚠ Slow filesystem detected. The benchmark took 414ms. If D:\portofolio\Portofolio\.next/dev is a network drive, consider moving it to a local folder.
+See more: https://nextjs.org/docs/app/guides/local-development
+
+○ Compiling / ...
+⨯ ./src/app/globals.css:1254:8
+Parsing CSS source code failed
+  [90m1252 |[0m }
+  [90m1253 |[0m
+[31m[1m>[0m [90m1254 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1255 |[0m
+  [90m1256 |[0m * {
+  [90m1257 |[0m   scroll-behavior: smooth;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1254:8
+  [90m1252 |[0m }
+  [90m1253 |[0m
+[31m[1m>[0m [90m1254 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1255 |[0m
+  [90m1256 |[0m * {
+  [90m1257 |[0m   scroll-behavior: smooth;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+○ Compiling /_error ...
+⨯ ./src/app/globals.css:1254:8
+Parsing CSS source code failed
+  [90m1252 |[0m }
+  [90m1253 |[0m
+[31m[1m>[0m [90m1254 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1255 |[0m
+  [90m1256 |[0m * {
+  [90m1257 |[0m   scroll-behavior: smooth;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1254:8
+  [90m1252 |[0m }
+  [90m1253 |[0m
+[31m[1m>[0m [90m1254 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1255 |[0m
+  [90m1256 |[0m * {
+  [90m1257 |[0m   scroll-behavior: smooth;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+ GET / 500 in 90ms (next.js: 55ms, application-code: 35ms)
+ GET /api/announcements 500 in 1463ms (next.js: 1444ms, application-code: 18ms)
+ GET /service-worker.js 500 in 41ms (next.js: 17ms, application-code: 24ms)
+⨯ ./src/app/globals.css:1254:8
+Parsing CSS source code failed
+  [90m1252 |[0m }
+  [90m1253 |[0m
+[31m[1m>[0m [90m1254 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1255 |[0m
+  [90m1256 |[0m * {
+  [90m1257 |[0m   scroll-behavior: smooth;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1254:8
+  [90m1252 |[0m }
+  [90m1253 |[0m
+[31m[1m>[0m [90m1254 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1255 |[0m
+  [90m1256 |[0m * {
+  [90m1257 |[0m   scroll-behavior: smooth;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+ GET / 500 in 51ms (next.js: 36ms, application-code: 15ms)
+⨯ ./src/app/globals.css:1254:8
+Parsing CSS source code failed
+  [90m1252 |[0m }
+  [90m1253 |[0m
+[31m[1m>[0m [90m1254 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1255 |[0m
+  [90m1256 |[0m * {
+  [90m1257 |[0m   scroll-behavior: smooth;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1254:8
+  [90m1252 |[0m }
+  [90m1253 |[0m
+[31m[1m>[0m [90m1254 |[0m @[36mimport[0m url([32m"https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...[0m
+  [90m     |[0m        [31m[1m^[0m
+  [90m1255 |[0m
+  [90m1256 |[0m * {
+  [90m1257 |[0m   scroll-behavior: smooth;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+ GET / 500 in 111ms (next.js: 18ms, application-code: 92ms)
+[browser] Uncaught Error: ./src/app/globals.css:1254:8
+Parsing CSS source code failed
+  1252 | }
+  1253 |
+> 1254 | @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...
+       |        ^
+  1255 |
+  1256 | * {
+  1257 |   scroll-behavior: smooth;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1254:8
+  1252 | }
+  1253 |
+> 1254 | @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...
+       |        ^
+  1255 |
+  1256 | * {
+  1257 |   scroll-behavior: smooth;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component]
+
+
+    at <unknown> (Error: ./src/app/globals.css:1254:8)
+    at <unknown> (./src/app/globals.css:1254:8)
+    at <unknown> (Error: (./src/app/globals.css:1254:8)
+    at <unknown> (./src/app/globals.css:1254:8)
+[browser] ./src/app/globals.css:1254:8
+Parsing CSS source code failed
+  1252 | }
+  1253 |
+> 1254 | @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...
+       |        ^
+  1255 |
+  1256 | * {
+  1257 |   scroll-behavior: smooth;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1254:8
+  1252 | }
+  1253 |
+> 1254 | @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...
+       |        ^
+  1255 |
+  1256 | * {
+  1257 |   scroll-behavior: smooth;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component] 
+[browser] ./src/app/globals.css:1254:8
+Parsing CSS source code failed
+  1252 | }
+  1253 |
+> 1254 | @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...
+       |        ^
+  1255 |
+  1256 | * {
+  1257 |   scroll-behavior: smooth;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1254:8
+  1252 | }
+  1253 |
+> 1254 | @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...
+       |        ^
+  1255 |
+  1256 | * {
+  1257 |   scroll-behavior: smooth;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component] 
+[browser] ./src/app/globals.css:1254:8
+Parsing CSS source code failed
+  1252 | }
+  1253 |
+> 1254 | @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...
+       |        ^
+  1255 |
+  1256 | * {
+  1257 |   scroll-behavior: smooth;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1254:8
+  1252 | }
+  1253 |
+> 1254 | @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...
+       |        ^
+  1255 |
+  1256 | * {
+  1257 |   scroll-behavior: smooth;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component] 
+[browser] ./src/app/globals.css:1254:8
+Parsing CSS source code failed
+  1252 | }
+  1253 |
+> 1254 | @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...
+       |        ^
+  1255 |
+  1256 | * {
+  1257 |   scroll-behavior: smooth;
+
+@import rules must precede all rules aside from @charset and @layer statements
+
+Generated code of PostCSS transform of file content of src/app/globals.css:
+./src/app/globals.css:1254:8
+  1252 | }
+  1253 |
+> 1254 | @import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800...
+       |        ^
+  1255 |
+  1256 | * {
+  1257 |   scroll-behavior: smooth;
+
+Import trace:
+  Client Component Browser:
+    ./src/app/globals.css [Client Component Browser]
+    ./src/app/layout.tsx [Server Component] 
+ GET / 200 in 3.0s (next.js: 1139ms, application-code: 1879ms)
+ GET /profile.jpg 404 in 216ms (next.js: 81ms, application-code: 135ms)
+⨯ The requested resource isn't a valid image for /profile.jpg received null
+ GET /profile.jpg 404 in 147ms (next.js: 16ms, application-code: 131ms)
+⨯ The requested resource isn't a valid image for /profile.jpg received null
+✓ Compiled in 1103ms
+ GET / 200 in 949ms (next.js: 270ms, application-code: 678ms)
+ GET / 200 in 124ms (next.js: 33ms, application-code: 91ms)
+ GET / 200 in 1011ms (next.js: 408ms, application-code: 602ms)
+ GET /profile.jpg 404 in 453ms (next.js: 230ms, application-code: 223ms)
+⨯ The requested resource isn't a valid image for /profile.jpg received null
+ GET /profile.jpg 404 in 186ms (next.js: 16ms, application-code: 170ms)
+⨯ The requested resource isn't a valid image for /profile.jpg received null
+✓ Compiled in 189ms
+ GET / 200 in 259ms (next.js: 184ms, application-code: 75ms)
+ GET / 200 in 44ms (next.js: 10ms, application-code: 34ms)
+ GET / 200 in 50ms (next.js: 8ms, application-code: 42ms)
+✓ Compiled in 420ms
