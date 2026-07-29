@@ -280,3 +280,5 @@ Import trace:
  GET / 200 in 44ms (next.js: 10ms, application-code: 34ms)
  GET / 200 in 50ms (next.js: 8ms, application-code: 42ms)
 ✓ Compiled in 420ms
+ GET /profile.jpg 404 in 5.4s (next.js: 4.2s, application-code: 1183ms)
+⨯ The requested resource isn't a valid image for /profile.jpg received null
